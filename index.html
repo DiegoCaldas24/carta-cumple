@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>¡Feliz Cumpleaños!</title>
+        <!-- Tailwind CSS para el diseño base -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <!-- Fuentes de Google -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link href="./style.css" rel="stylesheet" />
+    </head>
+    <body class="p-4">
+        <div
+            id="env-wrapper"
+            class="envelope-wrapper"
+            onclick="openEnvelope()"
+            role="button"
+        >
+            <div class="envelope"></div>
+
+            <div class="card" id="birthday-card">
+                <h1
+                    class="font-cursive text-3xl text-pink-600 mb-2 border-b-2 border-pink-100 pb-2 w-full text-center"
+                >
+                    ¡Feliz Cumpleaños!
+                </h1>
+
+                <div class="card-content">
+                    <p
+                        class="text-gray-700 text-base md:text-lg leading-relaxed whitespace-pre-line font-medium"
+                    >
+                        Feliz cumpleañossss 🎉 Hoy sí o sí tienes que sonreír
+                        bastante, así que nada de caritas serias ah :v. De
+                        verdad espero que este día esté lleno de cosas bonitas,
+                        que te sorprendan, que te consientan y que te hagan
+                        sentir lo especial que eres, porque sí, lo eres y
+                        bastante. No soy muy bueno escribiendo cosas así, pero
+                        por ti hago el intento jasjasj. Solo quiero que este
+                        nuevo año en tu vida venga con metas cumplidas, risas
+                        que te duelan la barriga xd, momentos inesperados y
+                        personas que te sumen siempre. Te mereces cosas grandes,
+                        aunque a veces no te des cuenta. Me hubiera gustado
+                        molestarte en persona, quitarte un pedazo de torta y
+                        decir que fue sin querer :v, pero bueno, igual quería
+                        estar presente de alguna forma hoy. Porque más allá de
+                        todo, sigues siendo alguien muy importante para mí.
+                        Gracias por ser como eres, por tu forma de hablar, por
+                        tu risa, por tu manera de ver las cosas. Coincidir
+                        contigo fue algo bonito, y eso nadie lo quita. Así que
+                        hoy celebra bastante, pide un deseo enorme (ojalá se
+                        cumpla jasjasj) y disfruta cada segundo. Que este año te
+                        acerque a todo lo que sueñas. Feliz cumpleaños, pásala
+                        increíble. Y nunca olvides lo valiosa que eres, ¿ok? 💖
+                    </p>
+                </div>
+
+                <div
+                    class="text-pink-500 font-bold text-3xl flex gap-6 pt-3 border-t border-pink-50 w-full justify-center"
+                >
+                    <span>✨</span>
+                    <span>🎂</span>
+                    <span>🎁</span>
+                </div>
+            </div>
+
+            <div class="front"></div>
+            <div class="flap" id="flap"></div>
+        </div>
+
+        <p
+            id="hint"
+            class="hint-text fixed bottom-10 text-pink-500 font-bold tracking-widest uppercase text-sm cursor-pointer z-50 text-center w-full px-4"
+        >
+            Toca el sobre para abrir tu sorpresa
+        </p>
+
+        <script src="./index.js"></script>
+    </body>
+</html>
